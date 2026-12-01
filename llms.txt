@@ -21,3 +21,17 @@
 - [Booking websites for moving companies](https://moovit-sites.pages.dev/): pick a package, choose funding, add a care plan, and pay securely.
 - [Booking website questions and answers](https://moovit-sites.pages.dev/faq.html): cost, deposits, timelines, packages, care plan, guarantee, and what happens after payment.
 - [Live demo booking site](https://moovit-co.pages.dev/): the Moovit booking site buyers are ordering.
+
+## Legal pages
+
+- Privacy: https://moovit-sites.pages.dev/privacy.html
+- Terms: https://moovit-sites.pages.dev/terms.html
+- Cookies: https://moovit-sites.pages.dev/cookies.html
+- Accessibility: https://moovit-sites.pages.dev/accessibility.html
+- Refunds: https://moovit-sites.pages.dev/refunds.html
+
+## Contact
+
+- Email: info@radioplayinc.com
+- No phone number or mailing address is published yet.
+- Payment is through Jim (pay.jim.com). The balance is only due when the site ships, and only once the buyer is happy with it.
